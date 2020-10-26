@@ -4,14 +4,15 @@ Please note, that the examples in this page are only available for BeastTokens 3
 First steps
 
 Before you can actually make use of BeastTokensAPI, you first have to import it into your project.
-Import with Maven
+
+# Import with Maven
 
 To import BeastTokensAPI, simply add the following code to your pom.xml
 Replace {VERSION} with the version listed at the top of this page.
 
 
-```
-<repositories>
+````
+.bg-yellow-light<repositories>
   <repository>
    <id>jitpack.io</id>
    <url>https://jitpack.io</url>
@@ -23,7 +24,7 @@ Replace {VERSION} with the version listed at the top of this page.
  <artifactId>BeastTokensAPI</artifactId>
  <version>{VERSION}</version>
 </dependency>
-```
+````
 ***
 
 Import with Gradle
