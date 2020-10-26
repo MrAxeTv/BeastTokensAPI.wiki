@@ -11,8 +11,8 @@ To import BeastTokensAPI, simply add the following code to your pom.xml
 Replace {VERSION} with the version listed at the top of this page.
 
 
-````
-.bg-yellow-light<repositories>
+```
+<repositories>
   <repository>
    <id>jitpack.io</id>
    <url>https://jitpack.io</url>
@@ -24,7 +24,7 @@ Replace {VERSION} with the version listed at the top of this page.
  <artifactId>BeastTokensAPI</artifactId>
  <version>{VERSION}</version>
 </dependency>
-````
+```
 ***
 
 Import with Gradle
