@@ -1,4 +1,4 @@
-## This page is about using BeastTokensAPI in your own plugin.
+#### #  This page is about using BeastTokensAPI in your own plugin.
 
 Please note, that the examples in this page are only available for BeastTokens 3.9.6 or higher!
 First steps
