@@ -10,24 +10,21 @@ To import BeastTokensAPI, simply add the following code to your pom.xml
 Replace {VERSION} with the version listed at the top of this page.
 
 
-> > > <repositories>
-> > >   <repository>
-> > >       <id>jitpack.io</id>
-> > >       <url>https://jitpack.io</url>
-> > >   </repository>
-> > > </repositories>
+```
+<repositories>
+  <repository>
+   <id>jitpack.io</id>
+   <url>https://jitpack.io</url>
+  </repository>
+</repositories>
+
+<dependency>
+ <groupId>com.github.MrAxeTv</groupId>
+ <artifactId>BeastTokensAPI</artifactId>
+ <version>{VERSION}</version>
+</dependency>
+```
 ***
-dasdasd
-***
-
-
-
-> <dependency>
->  <groupId>com.github.MrAxeTv</groupId>
->  <artifactId>BeastTokensAPI</artifactId>
->  <version>Tag</version>
-> </dependency>
-
 
 Import with Gradle
 
@@ -37,14 +34,20 @@ Replace {VERSION} with the version listed at the top of this page.
 
 [![](https://jitpack.io/v/MrAxeTv/BeastTokensAPI.svg)](https://jitpack.io/#MrAxeTv/BeastTokensAPI)
 
-`
+```
  allprojects {
   repositories {
 	...
 	maven { url 'https://jitpack.io' }
 	 }
    }
-`
+
+dependencies {
+  implementation 'com.github.MrAxeTv:BeastTokens:{VERSION}'
+ }
+```
+
+***
 Set PlaceholderAPI as (soft)depend
 
 Next step is to go to your plugin.yml and add "BeastTokens" as a depend or softdepend, depending (no pun intended) on if it is optional or not.
