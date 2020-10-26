@@ -9,7 +9,7 @@ Import with Maven
 To import BeastTokensAPI, simply add the following code to your pom.xml
 Replace {VERSION} with the version listed at the top of this page.
 
-`
+
 <repositories>
   <repository>
       <id>jitpack.io</id>
@@ -22,7 +22,8 @@ Replace {VERSION} with the version listed at the top of this page.
  <artifactId>BeastTokensAPI</artifactId>
  <version>Tag</version>
 </dependency>
-`
+
+
 Import with Gradle
 
 Here is how you can import BeastTokensAPI through gradle.
