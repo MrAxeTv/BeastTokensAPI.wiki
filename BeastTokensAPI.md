@@ -10,18 +10,18 @@ To import BeastTokensAPI, simply add the following code to your pom.xml
 Replace {VERSION} with the version listed at the top of this page.
 
 
-<repositories>
-  <repository>
-      <id>jitpack.io</id>
-      <url>https://jitpack.io</url>
-  </repository>
-</repositories>
+> <repositories>
+>   <repository>
+>       <id>jitpack.io</id>
+>       <url>https://jitpack.io</url>
+>   </repository>
+> </repositories>
 
-<dependency>
- <groupId>com.github.MrAxeTv</groupId>
- <artifactId>BeastTokensAPI</artifactId>
- <version>Tag</version>
-</dependency>
+> <dependency>
+>  <groupId>com.github.MrAxeTv</groupId>
+>  <artifactId>BeastTokensAPI</artifactId>
+>  <version>Tag</version>
+> </dependency>
 
 
 Import with Gradle
