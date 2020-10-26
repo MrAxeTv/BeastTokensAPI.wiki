@@ -1,10 +1,61 @@
-This page is about using PlaceholderAPI in your own plugin, to either let other plugins use your plugin, or just use placeholders from other plugins in your own.
+This page is about using BeastTokensAPI in your own plugin.
 
-Please note, that the examples in this page are only available for PlaceholderAPI 2.10.0 or higher!
+Please note, that the examples in this page are only available for BeastTokens 3.9.6 or higher!
 First steps
 
-Before you can actually make use of PlaceholderAPI, you first have to import it into your project.
+Before you can actually make use of BeastTokensAPI, you first have to import it into your project.
 Import with Maven
 
-To import PlaceholderAPI, simply add the following code to your pom.xml
+To import BeastTokensAPI, simply add the following code to your pom.xml
 Replace {VERSION} with the version listed at the top of this page.
+
+`
+<repositories>
+  <repository>
+      <id>jitpack.io</id>
+      <url>https://jitpack.io</url>
+  </repository>
+</repositories>
+
+<dependency>
+ <groupId>com.github.MrAxeTv</groupId>
+ <artifactId>BeastTokensAPI</artifactId>
+ <version>Tag</version>
+</dependency>
+`
+Import with Gradle
+
+Here is how you can import BeastTokensAPI through gradle.
+Put this into your Gradle.build.
+Replace {VERSION} with the version listed at the top of this page.
+`
+ allprojects {
+  repositories {
+	...
+	maven { url 'https://jitpack.io' }
+	 }
+   }
+`
+Set PlaceholderAPI as (soft)depend
+
+Next step is to go to your plugin.yml and add "BeastTokens" as a depend or softdepend, depending (no pun intended) on if it is optional or not.
+
+Example Softdepend:
+
+`name: ExamplePlugin`
+`version: 1.0`
+`author: author`
+`main: your.main.path.here`
+
+`softdepend: [PlaceholderAPI] # This is used, if your plugin works without PlaceholderAPI.`
+
+Example Depend:
+
+`name: ExamplePlugin`
+`version: 1.0`
+`author: author`
+`main: your.main.path.here`
+
+`depend: [PlaceholderAPI] # If your plugin requires PlaceholderAPI, to work, use this.`
+
+
