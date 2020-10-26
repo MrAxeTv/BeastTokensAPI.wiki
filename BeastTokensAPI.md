@@ -33,7 +33,6 @@ Here is how you can import BeastTokensAPI through gradle.
 Put this into your Gradle.build.
 Replace {VERSION} with the version listed at the top of this page.
 
-[![](https://jitpack.io/v/MrAxeTv/BeastTokensAPI.svg)](https://jitpack.io/#MrAxeTv/BeastTokensAPI)
 
 ```ruby
  allprojects {
