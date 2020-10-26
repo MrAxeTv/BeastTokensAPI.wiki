@@ -1,4 +1,4 @@
-This page is about using BeastTokensAPI in your own plugin.
+## This page is about using BeastTokensAPI in your own plugin.
 
 Please note, that the examples in this page are only available for BeastTokens 3.9.6 or higher!
 First steps
@@ -11,7 +11,7 @@ To import BeastTokensAPI, simply add the following code to your pom.xml
 Replace {VERSION} with the version listed at the top of this page.
 
 
-```
+```ruby
 <repositories>
   <repository>
    <id>jitpack.io</id>
@@ -35,7 +35,7 @@ Replace {VERSION} with the version listed at the top of this page.
 
 [![](https://jitpack.io/v/MrAxeTv/BeastTokensAPI.svg)](https://jitpack.io/#MrAxeTv/BeastTokensAPI)
 
-```
+```ruby
  allprojects {
   repositories {
 	...
@@ -44,7 +44,7 @@ Replace {VERSION} with the version listed at the top of this page.
    }
 
 dependencies {
-  implementation 'com.github.MrAxeTv:BeastTokens:{VERSION}'
+  implementation 'com.github.MrAxeTv:BeastTokensAPI:{VERSION}'
  }
 ```
 
@@ -54,7 +54,7 @@ dependencies {
 Next step is to go to your plugin.yml and add "BeastTokens" as a depend or softdepend, depending (no pun intended) on if it is optional or not.
 
 ### Example Softdepend:
-```
+```yml
 name: ExamplePlugin
 version: 1.0
 author: author
@@ -64,7 +64,7 @@ softdepend: [BeastTokens] # This is used, if your plugin works without BeastTOke
 ```
 ### Example Depend:
 
-```
+```yml
 name: ExamplePlugin
 version: 1.0
 author: author
