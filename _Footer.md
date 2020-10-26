@@ -4,3 +4,4 @@ Thanks for using BeastTokensAPI.
 
 [![](https://img.shields.io/discord/313673079362420737.svg?logo=discord&label=Discord&colorB=7289DA)](https://discord.gg/4d7NdE9)
 
+
