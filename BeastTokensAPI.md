@@ -47,7 +47,7 @@ Example Softdepend:
 `author: author`
 `main: your.main.path.here`
 
-`softdepend: [PlaceholderAPI] # This is used, if your plugin works without PlaceholderAPI.`
+`softdepend: [BeastTokens] # This is used, if your plugin works without BeastTOkens.`
 
 Example Depend:
 
@@ -56,6 +56,6 @@ Example Depend:
 `author: author`
 `main: your.main.path.here`
 
-`depend: [PlaceholderAPI] # If your plugin requires PlaceholderAPI, to work, use this.`
+`depend: [BeastTokens] # If your plugin requires BeastTokens, to work, use this.`
 
 
