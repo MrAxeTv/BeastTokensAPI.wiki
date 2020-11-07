@@ -12,12 +12,11 @@ Replace {VERSION} with the version listed at the top of this page.
 
 
 ```ruby
-<repositories>
   <repository>
    <id>jitpack.io</id>
    <url>https://jitpack.io</url>
   </repository>
-</repositories>
+
 
 <dependency>
  <groupId>com.github.MrAxeTv</groupId>
